@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal\\Personal Projects\\ServerAgent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|d:\\personal\\personal projects\\serveragent\\serveragent\\configuration\\agentsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|solutionrelative:serveragent\\configuration\\agentsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|d:\\personal\\personal projects\\serveragent\\serveragent\\collectors\\diskmetricscollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|solutionrelative:serveragent\\collectors\\diskmetricscollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|d:\\personal\\personal projects\\serveragent\\serveragent\\collectors\\eventlogcollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|solutionrelative:serveragent\\collectors\\eventlogcollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|d:\\personal\\personal projects\\serveragent\\serveragent\\services\\metricsapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|solutionrelative:serveragent\\services\\metricsapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|d:\\personal\\personal projects\\serveragent\\serveragent\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|solutionrelative:serveragent\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|d:\\personal\\personal projects\\serveragent\\serveragent\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EFE341E-4B36-43D6-ABAB-BD77C305165B}|ServerAgent\\ServerAgent.csproj|solutionrelative:serveragent\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventLogCollector.cs",
+              "DocumentMoniker": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Collectors\\EventLogCollector.cs",
+              "RelativeDocumentMoniker": "ServerAgent\\Collectors\\EventLogCollector.cs",
+              "ToolTip": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Collectors\\EventLogCollector.cs",
+              "RelativeToolTip": "ServerAgent\\Collectors\\EventLogCollector.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAWwL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T06:16:05.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DiskMetricsCollector.cs",
+              "DocumentMoniker": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Collectors\\DiskMetricsCollector.cs",
+              "RelativeDocumentMoniker": "ServerAgent\\Collectors\\DiskMetricsCollector.cs",
+              "ToolTip": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Collectors\\DiskMetricsCollector.cs",
+              "RelativeToolTip": "ServerAgent\\Collectors\\DiskMetricsCollector.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswBwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:23:33.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MetricsApiService.cs",
+              "DocumentMoniker": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Services\\MetricsApiService.cs",
+              "RelativeDocumentMoniker": "ServerAgent\\Services\\MetricsApiService.cs",
+              "ToolTip": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Services\\MetricsApiService.cs",
+              "RelativeToolTip": "ServerAgent\\Services\\MetricsApiService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:17:37.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\appsettings.json",
+              "RelativeDocumentMoniker": "ServerAgent\\appsettings.json",
+              "ToolTip": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\appsettings.json",
+              "RelativeToolTip": "ServerAgent\\appsettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-28T21:11:29.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgentSettings.cs",
+              "DocumentMoniker": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Configuration\\AgentSettings.cs",
+              "RelativeDocumentMoniker": "ServerAgent\\Configuration\\AgentSettings.cs",
+              "ToolTip": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Configuration\\AgentSettings.cs",
+              "RelativeToolTip": "ServerAgent\\Configuration\\AgentSettings.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:16:56.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Worker.cs",
+              "RelativeDocumentMoniker": "ServerAgent\\Worker.cs",
+              "ToolTip": "D:\\Personal\\Personal Projects\\ServerAgent\\ServerAgent\\Worker.cs",
+              "RelativeToolTip": "ServerAgent\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:16:45.604Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
